@@ -1,0 +1,168 @@
+*{
+  margin:0;
+  Padding:0;
+}
+
+body{
+  background: white;
+  color: : #4C1D95;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.container img{
+  width: 50%;
+  padding: 10px;
+  margin-bottom: 0;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  
+}
+
+.container p{
+  text-align: left;
+  color: black;
+  font-weight: bold;
+  padding: 0;
+  margin: 10px;
+}
+
+.book-content {
+    padding: 30px;
+    color: #EC4899;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+.book-cover {
+    float: left;
+    width: 40%;
+    height: auto;
+    margin-right: 0;
+    margin-bottom: 0px;
+    border-radius: 8px;
+}
+
+.thumbnails img{
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.CTA{
+    padding: 50px;
+    background: white;
+    color: black;
+}
+
+.CTA p{
+    color: white;
+    text-align: center;
+}
+
+.CTA h3{
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+
+.product{
+    background: white;
+    color: #4C1D95;
+    font-weight: bold;
+    text-align: center;
+}
+.product h1{
+    margin-bottom: 30px;
+}
+
+.product h2{
+    color: #4C1D95;
+}
+
+.product p  strong{
+    color: #38BDF8;
+}
+
+
+
+.middle-section{
+    font-weight: bold;
+    float: left;
+}
+
+.middle-section p{
+    color: white;
+}
+.other-books{
+    font-weight: bold;
+}
+
+.other-books h4{
+    color:  #4C1D95;
+    margin-top: 30px;
+}
+
+.middle-section button{
+    padding: 20px 10px;
+    font-weight: bold;
+    margin: 1rem;
+    margin-bottom: 30px;
+    background:#EC4899 ;
+    color: white;
+    border-radius: 15px;
+    border: none;
+}
+
+.middle-section button:hover{ filter: brightness(0.92);
+    
+    
+}
+
+.book-covers {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.book-covers img {
+    width: 120px;
+    height: 180px;
+    object-fit: cover;
+}
+
+
+
+
+.middle-section {
+  background:
+    radial-gradient(circle at 20% 20%, rgba(76, 29, 149, 0.55), transparent 55%),
+    radial-gradient(circle at 85% 75%, rgba(236, 72, 153, 0.22), transparent 50%),
+    linear-gradient(180deg, #0F172A 0%, #1E1B4B 55%, #0F172A 100%);
+}
+
+.ebook-heading {
+  background-color: #F3E8FF; /* Soft Lavender White */
+  color: #4C1D95; /* Rich Cosmic Purple text */
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+ 
+}
+
+.ebook-heading {
+  position: static;
+  top: 0;
+  z-index: 50;
+}
+
+.stay-in {
+    padding: 20px 10px;
+margin: 0;
+    background: black;
+    color: white;
+    border-radius: 12px;
+}
+
